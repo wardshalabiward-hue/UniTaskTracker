@@ -1,0 +1,3 @@
+STUDENT:Student
+SUBJECT:MATH1000|Math|10|Yasir|Yasir@outlook.com
+TASK:Final Exam,20/6/2026,3,true
